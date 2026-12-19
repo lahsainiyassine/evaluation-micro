@@ -10,8 +10,17 @@ Ce dépôt regroupe les 3 exercices de l'évaluation (`evaluation-micro`) :
 ./mvnw test
 ```
 
-## Capture d'écran d'exécution
 
-Commande exécutée : `.\mvnw.cmd test`
+## Captures d'écran d'exécution
 
-![Capture d'exécution - evaluation-micro](screenshots/execution.png)
+### 1. Exercice 1 : Gestion de Stock (Commande, Produits, Dates)
+![Exercice 1 : Gestion de Stock (Commande, Produits, Dates)](screenshots/01-exercice1-gestion-stock.png)
+
+### 2. Exercice 2 : Gestion de Projets & Tâches
+![Exercice 2 : Gestion de Projets & Tâches](screenshots/02-exercice2-gestion-projets.png)
+
+### 3. Exercice 3 : Gestion d'État Civil
+![Exercice 3 : Gestion d'État Civil](screenshots/03-exercice3-etat-civil.png)
+
+### 4. Build multi-modules global (`mvnw test`)
+![Build multi-modules global (`mvnw test`)](screenshots/04-reactor-maven-global.png)
