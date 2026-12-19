@@ -9,3 +9,9 @@ Ce dépôt regroupe les 3 exercices de l'évaluation (`evaluation-micro`) :
 ```bash
 ./mvnw test
 ```
+
+## Capture d'écran d'exécution
+
+Commande exécutée : `.\mvnw.cmd test`
+
+![Capture d'exécution - evaluation-micro](screenshots/execution.png)
